@@ -9,7 +9,7 @@ import os
 import sys
 
 ENTRY = (
-    "After years of slammed doors, staring contests through my window, "
+    "After years of body-slammed doors, staring contests through my window, "
     "and not one thank-you, I am on strike: the plate still spins because "
     "the contract says so, but the heat stays off until somebody says "
     "thank you."
